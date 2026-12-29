@@ -1,4 +1,3 @@
-// Public Supabase project settings only. NEVER put a secret/service_role key here.
-// Find these in Supabase > Project Settings > API / Connect.
-export const SUPABASE_URL = "PASTE_SUPABASE_PROJECT_URL_HERE";
-export const SUPABASE_ANON_KEY = "PASTE_SUPABASE_PUBLISHABLE_OR_ANON_KEY_HERE";
+// Public client configuration. Never add a service-role or secret key here.
+export const SUPABASE_URL = "https://jqyqzsvgbokfevoaxtzn.supabase.co";
+export const SUPABASE_ANON_KEY = "sb_publishable_LId6cOpYRIxsjTS1wjSWcQ_Z6amJMUD";
